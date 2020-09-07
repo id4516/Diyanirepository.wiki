@@ -1,7 +1,7 @@
 # Home
  [1. Abstract](1. Abstract)
 
- [2.Introduction](2.Introduction)
+ [2. Introduction](2.Introduction)
 
  [3.Methodology](3.Methodology)
 
