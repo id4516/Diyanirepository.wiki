@@ -1,1 +1,1 @@
-Welcome to the Diyanirepository wiki!
+Welcome to the Diyani repository wiki!
