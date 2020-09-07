@@ -1,25 +1,14 @@
-# Abstract
-[1. Abstract](1.Abstract)		
+# Home
+ [1. Abstract](1. Abstract)
 
-# Introduction	
- [What is the project about](What is the project about)
+ [2. Introduction](2. Introduction)
 
- [Motivation](Motivation)	
+ [3. Methodology](3. Methodology)
 
- [Problem Statment](Problem Statment)	
+ [4. Results](4. Results)
 
-# Running a test	
- [Local test](Local-test)	
+ [5. Conclusion](5. Conclusion)
 
- [Remote test](Remote-test)	
+ [6. Future_Work](6. Future_Work)
 
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
-
-  
+ [7. References](7. References)
