@@ -1,8 +1,8 @@
 # Abstract
 [1. Abstract](1.Abstract)		
 
-# 2. Introduction	
- [2. Introduction](2. Introduction)
+# Introduction	
+ [2.Introduction](2.Introduction)
 
  [XML specification](XML-specification)	
 
